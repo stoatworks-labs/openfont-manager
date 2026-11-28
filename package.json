@@ -23,8 +23,8 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.5",
-    "@types/node": "^26.6.6",
+    "@tauri-apps/cli": "^2.12.6",
+    "@types/node": "^26.6.10",
     "@types/react": "^19.3.2",
     "@types/react-dom": "^19.2.5",
     "@vitejs/plugin-react": "^6.3.0",
